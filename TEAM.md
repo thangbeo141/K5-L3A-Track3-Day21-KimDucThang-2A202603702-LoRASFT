@@ -1,27 +1,17 @@
 # LAB 21 · Nhóm
 
-Tên nhóm: [điền] · Lớp: [L3A / L3B] · Repo: [điền tên repo theo SUBMISSION.md]
+Tên nhóm: Cá nhân · Lớp: L3A · Repo: K5-L3A-Track3-Day21-KimDucThang-2A202603702-LoRASFT
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | [điền] (trưởng nhóm) | [điền] | [điền] | [có / chưa] |
-| 2 | [điền] | [điền] | [điền] | [có / chưa] |
-| 3 | [điền] | [điền] | [điền] | [có / chưa] |
-
-Nhóm 1 người chỉ cần điền dòng 1. Xoá các dòng không dùng.
+| 1 | Kim Đức Thắng (trưởng nhóm) | 2A202603702 | Cá nhân | chưa |
 
 # Cá nhân
 
 Mỗi thành viên có một mục, đặt tên theo mẫu `## HoVaTen-MSSV` (không dấu).
 
-## NguyenVanA-2201234
+## KimDucThang-2A202603702
 
-- Checkpoint đã làm: [CP1 / CP2 / CP3 / CP4]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
-
-## HoVaTen-MSSV
-
-- Checkpoint đã làm: [điền]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
+- Checkpoint đã làm: CP1, CP2, CP3, CP4
+- Đã làm gì: Thực hiện toàn bộ pipeline Lab 21 trên Google Colab (T4 GPU): chạy mask audit và viết nhận xét, fine-tune LoRA cho Qwen3-0.6B trên contract tool, chạy đánh giá so sánh base vs adapted (kèm regression trên contract SQL), và export GGUF chạy kiểm tra round-trip. Hoàn thiện báo cáo và kiểm tra bằng `verify.py`.
+- Đóng góp: 100%
